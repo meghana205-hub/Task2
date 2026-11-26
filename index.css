@@ -1,0 +1,19 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin:0;
+    gap:10px;
+}
+
+
+button[onclick="add()"]{
+    background-color:blue;
+}
+button[onclick="mul()"]{
+    background-color:green;
+}
+button[onclick="ans()"]{
+    background-color:red;
+}
